@@ -1,19 +1,22 @@
 import { Button } from "@/components/ui/button";
+import Header from "./_components/Header";
 import Image from "next/image";
+import Hero from "./_components/Hero";
 
 /**
  * Default page of the application.
  * @returns 
  */
 
-
-
-
 export default function Home() {
   return (
-   <div>
-    <h1 className="font-game text-2xl">Hello World</h1>
-    <Button>subscribe</Button>
+   <div className='flex flex-col items-center'>
+    {/* header / Navbar */}
+    <Header />
+
+    {/* Hero Section */}
+    <Hero />
+    
    </div> 
   );
 }
