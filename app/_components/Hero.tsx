@@ -1,5 +1,6 @@
 import React from 'react'
 import Image from 'next/image'
+import { Button } from '@/components/ui/button'
 
 function Hero() {
   return (
@@ -12,10 +13,9 @@ function Hero() {
 
       <div className='absolute inset-0 flex flex-col items-center justify-center text-center p-4'>
         <h2 className='font-bold text-7xl font-game text-white drop-shadow-lg'>Start Your</h2>
-        <h2 className='font-semibold text-2xl text-white drop-shadow-md'>Coding Journey</h2>
-        <button className='mt-4 px-6 py-3 bg-blue-500 text-white font-bold rounded-md hover:bg-blue-600 transition-colors'>
-          GET STARTED
-        </button>
+        <h2 className='font-bold text-8xl font-game text-yellow-400 drop-shadow-md'>Coding Journey</h2>
+        <h2 className='mt-5 font-game text-3xl'>Beginner friendly coding courses and projects</h2>
+        <Button className='font-game text-3xl p-5 mt-7' variant={'pixel'}>Get Started</Button>
       </div>
     </div>
   )

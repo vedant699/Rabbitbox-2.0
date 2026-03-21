@@ -78,7 +78,7 @@ function Header() {
   const rightCourses = courses.slice(half)
 
   return (
-    <div className='p-4 max-w-7xl flex justify-between w-full items-center flex-row flex'>
+    <div className='p-4 max-w-7xl flex justify-between w-full items-center flex-row'>
       <div className='flex gap-2 items-center'>
         <Image src={'/logo.png'} alt='logo' width={40} height={40}/>
         <h2 className='font-bold text-4xl font-game'>CodeBox</h2> 
@@ -89,7 +89,7 @@ function Header() {
         <NavigationMenuItem>
         <NavigationMenuTrigger>Courses</NavigationMenuTrigger>
         <NavigationMenuContent>
-          <div className='grid grid-cols-1 md:grid-cols-2 gap-6 p-4 w-full max-w-[700px]'>
+          <div className='grid grid-cols-1 md:grid-cols-2 gap-6 p-4 w-full max-w-lg'>
             <div>
               <h4 className='mb-2 font-semibold'>Courses Part 1</h4>
               <ul className='space-y-2'>
